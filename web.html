@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Rajarata — the ancient heart of Sri Lanka. Explore sacred cities, wildlife, heritage sites, and unforgettable cultural experiences in Anuradhapura, Mihintale, and beyond.">
+    <meta name="keywords" content="Rajarata, Sri Lanka travel, Anuradhapura, ancient cities, heritage tours, wildlife safaris, Mihintale, Wilpattu, cultural experiences">
+    <meta name="author" content="Rajarata Travel">
+    <meta property="og:title" content="Rajarata — Discover the Heart of Ancient Sri Lanka">
+    <meta property="og:description" content="Explore ancient kingdoms, sacred cities, breathtaking nature, and unforgettable journeys in Sri Lanka's Rajarata region.">
+    <meta property="og:type" content="website">
+    <title>Rajarata — Discover the Heart of Ancient Sri Lanka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦁</text></svg>">
+<base target="_blank">
+</head>
+<body>
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="Rajarata Home">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 28L20 10L28 28H12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    <circle cx="20" cy="22" r="3" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <span class="logo-text">Rajarata</span>
+            </a>
+
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+                <li role="none"><a href="#destinations" class="nav-link" role="menuitem">Destinations</a></li>
+                <li role="none"><a href="#experiences" class="nav-link" role="menuitem">Experiences</a></li>
+                <li role="none"><a href="#heritage" class="nav-link" role="menuitem">Culture</a></li>
+                <li role="none"><a href="#guide" class="nav-link" role="menuitem">Travel Guide</a></li>
+                <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+
+            <a href="#planner" class="btn btn-primary nav-cta">Explore Now</a>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home" aria-label="Hero section">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1588258525935-2e2289e6f5ee?w=1920&q=80" alt="Ancient Sri Lankan stupa at sunset with golden light" loading="eager">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <p class="hero-eyebrow reveal-up">Welcome to Sri Lanka</p>
+                <h1 class="hero-title reveal-up">Discover the Heart of <span class="text-gold">Ancient Sri Lanka</span></h1>
+                <p class="hero-subtitle reveal-up">Explore Rajarata — where ancient kingdoms, sacred cities, breathtaking nature, and unforgettable journeys come together.</p>
+                <div class="hero-buttons reveal-up">
+                    <a href="#destinations" class="btn btn-primary btn-lg">Explore Destinations</a>
+                    <a href="#planner" class="btn btn-outline btn-lg">Plan Your Journey</a>
+                </div>
+                <div class="hero-search reveal-up">
+                    <div class="search-box">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="M21 21l-4.35-4.35"/>
+                        </svg>
+                        <input type="text" id="heroSearch" placeholder="Search destinations, experiences, or attractions..." aria-label="Search destinations and experiences">
+                        <button class="search-btn" id="searchBtn" aria-label="Search">Search</button>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator" aria-hidden="true">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll to explore</span>
+            </div>
+        </section>
+
+        <!-- Stats Bar -->
+        <section class="stats-bar" aria-label="Quick facts">
+            <div class="stats-container">
+                <div class="stat-item reveal-up">
+                    <span class="stat-number" data-count="2500">0</span>
+                    <span class="stat-label">Years of History</span>
+                </div>
+                <div class="stat-item reveal-up">
+                    <span class="stat-number" data-count="8">0</span>
+                    <span class="stat-label">UNESCO Sites</span>
+                </div>
+                <div class="stat-item reveal-up">
+                    <span class="stat-number" data-count="15">0</span>
+                    <span class="stat-label">National Parks</span>
+                </div>
+                <div class="stat-item reveal-up">
+                    <span class="stat-number" data-count="100">0</span>
+                    <span class="stat-label">+ Ancient Sites</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destinations Section -->
+        <section class="destinations" id="destinations" aria-labelledby="destinations-heading">
+            <div class="section-header">
+                <p class="section-eyebrow reveal-up">Explore</p>
+                <h2 class="section-title reveal-up" id="destinations-heading">Sacred Destinations</h2>
+                <p class="section-desc reveal-up">Journey through the ancient cities and natural wonders that define the soul of Rajarata.</p>
+            </div>
+            <div class="destinations-grid" id="destinationsGrid">
+                <article class="destination-card reveal-up" data-category="ancient heritage">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1569949380638-555a28b7475e?w=600&q=80" alt="Ruwanwelisaya Stupa in Anuradhapura" loading="lazy">
+                        <span class="card-badge">UNESCO Heritage</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-location">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            North Central Province
+                        </span>
+                        <h3>Anuradhapura</h3>
+                        <p>The first ancient capital of Sri Lanka, home to sacred Bodhi trees, magnificent stupas, and ruins spanning over two millennia of civilization.</p>
+                        <a href="#" class="card-link">Explore <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+
+                <article class="destination-card reveal-up" data-category="spiritual">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=600&q=80" alt="Mihintale mountain temple at sunrise" loading="lazy">
+                        <span class="card-badge">Spiritual</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-location">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Anuradhapura District
+                        </span>
+                        <h3>Mihintale</h3>
+                        <p>The cradle of Buddhism in Sri Lanka, where 1,840 steps lead to panoramic views and ancient meditation caves on this sacred mountain.</p>
+                        <a href="#" class="card-link">Explore <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+
+                <article class="destination-card reveal-up" data-category="nature">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&q=80" alt="Dense forest landscape of Ritigala" loading="lazy">
+                        <span class="card-badge">Nature</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-location">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Anuradhapura District
+                        </span>
+                        <h3>Ritigala</h3>
+                        <p>A mystical mountain monastery surrounded by dense rainforest, featuring ancient ruins, medicinal herbs, and incredible biodiversity.</p>
+                        <a href="#" class="card-link">Explore <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+
+                <article class="destination-card reveal-up" data-category="nature water">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&q=80" alt="Serene lake reservoir in Sri Lanka" loading="lazy">
+                        <span class="card-badge">Water</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-location">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Anuradhapura District
+                        </span>
+                        <h3>Kala Wewa</h3>
+                        <p>An ancient reservoir built by King Datusena in the 5th century, showcasing remarkable engineering and offering peaceful waterside scenery.</p>
+                        <a href="#" class="card-link">Explore <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+
+                <article class="destination-card reveal-up" data-category="wildlife">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?w=600&q=80" alt="Leopard in Wilpattu National Park" loading="lazy">
+                        <span class="card-badge">Wildlife</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-location">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            North Western Province
+                        </span>
+                        <h3>Wilpattu</h3>
+                        <p>Sri Lanka's largest national park, famous for its leopard population, natural lakes called 'villus', and diverse wildlife in pristine wilderness.</p>
+                        <a href="#" class="card-link">Explore <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+
+                <article class="destination-card reveal-up" data-category="ancient heritage">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1580137189272-c9379f8864fd?w=600&q=80" alt="Aukana Buddha statue" loading="lazy">
+                        <span class="card-badge">Heritage</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-location">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Anuradhapura District
+                        </span>
+                        <h3>Aukana</h3>
+                        <p>Home to the tallest ancient Buddha statue in Sri Lanka, carved from a single granite rock and standing at 12 meters of serene beauty.</p>
+                        <a href="#" class="card-link">Explore <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+
+                <article class="destination-card reveal-up" data-category="spiritual">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1609766856921-7e0a0c06184d?w=600&q=80" alt="Thanthirimale ancient temple" loading="lazy">
+                        <span class="card-badge">Spiritual</span>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-location">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Anuradhapura District
+                        </span>
+                        <h3>Thanthirimale</h3>
+                        <p>An ancient village temple with pre-historic rock paintings, a sacred Bodhi tree, and serene surroundings away from the tourist crowds.</p>
+                        <a href="#" class="card-link">Explore <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Featured Experiences -->
+        <section class="experiences" id="experiences" aria-labelledby="experiences-heading">
+            <div class="section-header light">
+                <p class="section-eyebrow reveal-up">Adventures</p>
+                <h2 class="section-title reveal-up" id="experiences-heading">Featured Experiences</h2>
+                <p class="section-desc reveal-up">Curated journeys that immerse you in the essence of Rajarata's culture, nature, and heritage.</p>
+            </div>
+            <div class="experiences-grid">
+                <div class="experience-card reveal-up">
+                    <div class="exp-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M24 4L4 14v20l20 10 20-10V14L24 4z"/>
+                            <path d="M24 24v20M4 14l20 10 20-10"/>
+                        </svg>
+                    </div>
+                    <h3>Ancient City Exploration</h3>
+                    <p>Walk through millennia of history as you explore the sacred ruins, stupas, and monasteries of Sri Lanka's first capital.</p>
+                </div>
+                <div class="experience-card reveal-up">
+                    <div class="exp-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="24" cy="24" r="8"/>
+                            <path d="M24 4v6M24 38v6M4 24h6M38 24h6"/>
+                            <path d="M9.86 9.86l4.24 4.24M33.9 33.9l4.24 4.24M9.86 38.14l4.24-4.24M33.9 14.1l4.24-4.24"/>
+                        </svg>
+                    </div>
+                    <h3>Wildlife Safaris</h3>
+                    <p>Spot leopards, elephants, and exotic birds in Wilpattu National Park with expert naturalist guides on jeep safaris.</p>
+                </div>
+                <div class="experience-card reveal-up">
+                    <div class="exp-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M24 4c-8 8-12 16-12 24a12 12 0 0024 0c0-8-4-16-12-24z"/>
+                            <path d="M24 28a4 4 0 100-8 4 4 0 000 8z"/>
+                        </svg>
+                    </div>
+                    <h3>Cultural Immersion</h3>
+                    <p>Participate in traditional ceremonies, learn local crafts, and connect with the warm communities that preserve ancient traditions.</p>
+                </div>
+                <div class="experience-card reveal-up">
+                    <div class="exp-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M24 4v40M4 24h40"/>
+                            <circle cx="24" cy="24" r="12"/>
+                        </svg>
+                    </div>
+                    <h3>Sunrise & Sunset Tours</h3>
+                    <p>Witness breathtaking golden hours from Mihintale's summit and ancient stupas as the landscape transforms with light.</p>
+                </div>
+                <div class="experience-card reveal-up">
+                    <div class="exp-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M8 40V20l8-8 8 8v20M24 40V12l8-8 8 8v28"/>
+                            <path d="M4 40h40"/>
+                        </svg>
+                    </div>
+                    <h3>Village Experiences</h3>
+                    <p>Live like a local in traditional villages, learn farming, cook authentic Sri Lankan meals, and share stories by the fire.</p>
+                </div>
+                <div class="experience-card reveal-up">
+                    <div class="exp-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="24" cy="24" r="18"/>
+                            <path d="M24 12v12l8 8"/>
+                        </svg>
+                    </div>
+                    <h3>Cycling Heritage Trails</h3>
+                    <p>Pedal through ancient ruins, rural landscapes, and hidden pathways on guided cycling tours through history.</p>
+                </div>
+                <div class="experience-card reveal-up">
+                    <div class="exp-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M6 40c0-12 8-20 18-20s18 8 18 20"/>
+                            <path d="M24 20V8M16 12l8-8 8 8"/>
+                        </svg>
+                    </div>
+                    <h3>Nature & Hiking</h3>
+                    <p>Trek through Ritigala's mystical forests, discover medicinal plants, and encounter endemic wildlife on guided nature walks.</p>
+                </div>
+                <div class="experience-card reveal-up">
+                    <div class="exp-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M12 24c0-8 5.37-14 12-14s12 6 12 14-5.37 18-12 18S12 32 12 24z"/>
+                            <path d="M18 18c2-2 6-2 8 0M18 28h12"/>
+                        </svg>
+                    </div>
+                    <h3>Local Food Journeys</h3>
+                    <p>Savor authentic Sri Lankan cuisine — from street food to royal feasts — with cooking classes and market tours.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ancient Heritage Timeline -->
+        <section class="heritage" id="heritage" aria-labelledby="heritage-heading">
+            <div class="heritage-bg">
+                <img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?w=1920&q=80" alt="Ancient Sri Lankan ruins" loading="lazy">
+                <div class="heritage-overlay"></div>
+            </div>
+            <div class="heritage-content">
+                <div class="section-header light">
+                    <p class="section-eyebrow reveal-up">History</p>
+                    <h2 class="section-title reveal-up" id="heritage-heading">Ancient Heritage</h2>
+                    <p class="section-desc reveal-up">Trace the footsteps of kings, monks, and master builders across 2,500 years of civilization.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-line" aria-hidden="true"></div>
+
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">543 BCE</span>
+                            <h3>Arrival of Prince Vijaya</h3>
+                            <p>The legendary founding of the Sinhalese civilization marks the beginning of Sri Lanka's recorded history and the Rajarata legacy.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">377 BCE</span>
+                            <h3>Foundation of Anuradhapura</h3>
+                            <p>King Pandukabhaya establishes the first capital city, which would flourish for over 1,400 years as a center of Buddhist civilization.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">247 BCE</span>
+                            <h3>Introduction of Buddhism</h3>
+                            <p>Mahinda Thero brings Buddhism to Mihintale, transforming Sri Lankan culture, art, and architecture forever.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">161 BCE – 137 CE</span>
+                            <h3>Golden Age of Irrigation</h3>
+                            <p>Massive reservoir systems including Kala Wewa are constructed, creating one of history's most sophisticated hydraulic civilizations.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">5th Century CE</span>
+                            <h3>Aukana Buddha Statue</h3>
+                            <p>Master sculptors carve the 12-meter standing Buddha from a single granite boulder, a masterpiece of ancient art.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal-up">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">Present Day</span>
+                            <h3>Living Heritage</h3>
+                            <p>Rajarata continues to inspire as a living museum where ancient traditions, rituals, and craftsmanship thrive alongside modern life.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Travel Guide -->
+        <section class="guide" id="guide" aria-labelledby="guide-heading">
+            <div class="section-header">
+                <p class="section-eyebrow reveal-up">Essentials</p>
+                <h2 class="section-title reveal-up" id="guide-heading">Travel Guide</h2>
+                <p class="section-desc reveal-up">Everything you need to know for an unforgettable journey through Rajarata.</p>
+            </div>
+            <div class="guide-grid">
+                <article class="guide-card reveal-up">
+                    <div class="guide-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="24" cy="24" r="18"/>
+                            <path d="M24 12v12l8 8"/>
+                        </svg>
+                    </div>
+                    <h3>Best Time to Visit</h3>
+                    <p><strong>May to September</strong> is ideal for the dry season with clear skies. The <strong>Anuradhapura Poson Festival</strong> in June is a spectacular cultural experience. Avoid the monsoon months of October to January for outdoor exploration.</p>
+                </article>
+
+                <article class="guide-card reveal-up">
+                    <div class="guide-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M8 36V16l8-8 8 8v20M24 36V8l8-8 8 8v28"/>
+                            <path d="M4 36h40"/>
+                        </svg>
+                    </div>
+                    <h3>How to Get There</h3>
+                    <p>Fly to <strong>Colombo Bandaranaike Airport</strong>, then take a scenic 4-hour drive or train to Anuradhapura. Private drivers, buses, and trains connect all major destinations within Rajarata.</p>
+                </article>
+
+                <article class="guide-card reveal-up">
+                    <div class="guide-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M8 40V20l8-8 8 8v20M24 40V12l8-8 8 8v28"/>
+                            <path d="M4 40h40"/>
+                        </svg>
+                    </div>
+                    <h3>Where to Stay</h3>
+                    <p>Choose from <strong>luxury heritage hotels</strong> in Anuradhapura, <strong>eco-lodges</strong> near Wilpattu, <strong>authentic homestays</strong> in villages, or <strong>boutique guesthouses</strong> with traditional Sri Lankan hospitality.</p>
+                </article>
+
+                <article class="guide-card reveal-up">
+                    <div class="guide-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <rect x="8" y="12" width="32" height="24" rx="2"/>
+                            <path d="M8 20h32M16 28h8"/>
+                        </svg>
+                    </div>
+                    <h3>Local Transportation</h3>
+                    <p><strong>Tuk-tuks</strong> are perfect for short trips. <strong>Bicycles</strong> let you explore ancient sites at your own pace. <strong>Private cars with drivers</strong> offer comfort for longer distances between destinations.</p>
+                </article>
+
+                <article class="guide-card reveal-up">
+                    <div class="guide-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M12 24c0-8 5.37-14 12-14s12 6 12 14-5.37 18-12 18S12 32 12 24z"/>
+                            <path d="M18 18c2-2 6-2 8 0M18 28h12"/>
+                        </svg>
+                    </div>
+                    <h3>Food to Try</h3>
+                    <p>Don't miss <strong>rice and curry</strong> with local vegetables, <strong>string hoppers</strong> for breakfast, <strong>kottu roti</strong> from street vendors, fresh <strong>king coconut</strong>, and traditional <strong>Sri Lankan sweets</strong> like kavum and kokis.</p>
+                </article>
+
+                <article class="guide-card reveal-up">
+                    <div class="guide-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M24 4L4 14v20l20 10 20-10V14L24 4z"/>
+                            <path d="M24 24v20M4 14l20 10 20-10"/>
+                        </svg>
+                    </div>
+                    <h3>Travel Tips</h3>
+                    <p>Wear <strong>modest clothing</strong> at religious sites. Carry <strong>sun protection</strong> and water. <strong>Early mornings</strong> are best for site visits. Respect local customs and always ask before photographing people.</p>
+                </article>
+
+                <article class="guide-card reveal-up">
+                    <div class="guide-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M24 4v8M24 36v8M4 24h8M36 24h8"/>
+                            <circle cx="24" cy="24" r="10"/>
+                        </svg>
+                    </div>
+                    <h3>Safety Information</h3>
+                    <p>Rajarata is <strong>very safe</strong> for travelers. Take standard precautions with valuables. Stay hydrated in the heat. Wildlife areas require guided visits. Emergency services are available in Anuradhapura town.</p>
+                </article>
+
+                <article class="guide-card reveal-up">
+                    <div class="guide-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M24 4c-8 8-12 16-12 24a12 12 0 0024 0c0-8-4-16-12-24z"/>
+                            <path d="M24 16v12M24 32v2"/>
+                        </svg>
+                    </div>
+                    <h3>Entry Requirements</h3>
+                    <p>Most visitors need an <strong>Electronic Travel Authorization (ETA)</strong>. Check current visa requirements before travel. Ensure your passport is valid for at least 6 months beyond your stay.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Travel Planner -->
+        <section class="planner" id="planner" aria-labelledby="planner-heading">
+            <div class="planner-bg">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80" alt="Sri Lankan landscape" loading="lazy">
+                <div class="planner-overlay"></div>
+            </div>
+            <div class="planner-content">
+                <div class="section-header light">
+                    <p class="section-eyebrow reveal-up">Plan</p>
+                    <h2 class="section-title reveal-up" id="planner-heading">Interactive Travel Planner</h2>
+                    <p class="section-desc reveal-up">Customize your perfect Rajarata adventure in just a few clicks.</p>
+                </div>
+
+                <div class="planner-form reveal-up">
+                    <div class="planner-row">
+                        <div class="planner-field">
+                            <label for="tripDays">Number of Days</label>
+                            <select id="tripDays" aria-label="Select number of days">
+                                <option value="2">2 Days</option>
+                                <option value="3" selected>3 Days</option>
+                                <option value="5">5 Days</option>
+                                <option value="7">7 Days</option>
+                            </select>
+                        </div>
+                        <div class="planner-field">
+                            <label for="travelStyle">Travel Style</label>
+                            <select id="travelStyle" aria-label="Select travel style">
+                                <option value="relaxed">Relaxed & Easy</option>
+                                <option value="balanced" selected>Balanced</option>
+                                <option value="adventurous">Adventurous</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="planner-field">
+                        <label>Interests (Select all that apply)</label>
+                        <div class="interests-grid" role="group" aria-label="Select your interests">
+                            <label class="interest-chip">
+                                <input type="checkbox" value="heritage" checked>
+                                <span>Ancient Heritage</span>
+                            </label>
+                            <label class="interest-chip">
+                                <input type="checkbox" value="wildlife" checked>
+                                <span>Wildlife</span>
+                            </label>
+                            <label class="interest-chip">
+                                <input type="checkbox" value="nature">
+                                <span>Nature & Hiking</span>
+                            </label>
+                            <label class="interest-chip">
+                                <input type="checkbox" value="culture" checked>
+                                <span>Culture</span>
+                            </label>
+                            <label class="interest-chip">
+                                <input type="checkbox" value="food">
+                                <span>Food</span>
+                            </label>
+                            <label class="interest-chip">
+                                <input type="checkbox" value="photography">
+                                <span>Photography</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="planner-field">
+                        <label>Places to Include</label>
+                        <div class="places-grid" role="group" aria-label="Select places to visit">
+                            <label class="place-chip">
+                                <input type="checkbox" value="anuradhapura" checked>
+                                <span>Anuradhapura</span>
+                            </label>
+                            <label class="place-chip">
+                                <input type="checkbox" value="mihintale" checked>
+                                <span>Mihintale</span>
+                            </label>
+                            <label class="place-chip">
+                                <input type="checkbox" value="ritigala">
+                                <span>Ritigala</span>
+                            </label>
+                            <label class="place-chip">
+                                <input type="checkbox" value="wilpattu" checked>
+                                <span>Wilpattu</span>
+                            </label>
+                            <label class="place-chip">
+                                <input type="checkbox" value="aukana">
+                                <span>Aukana</span>
+                            </label>
+                            <label class="place-chip">
+                                <input type="checkbox" value="thanthirimale">
+                                <span>Thanthirimale</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-lg planner-btn" id="generateItinerary">Generate My Itinerary</button>
+                </div>
+
+                <div class="itinerary-result" id="itineraryResult" aria-live="polite">
+                    <!-- Generated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+            <div class="section-header">
+                <p class="section-eyebrow reveal-up">Visual Journey</p>
+                <h2 class="section-title reveal-up" id="gallery-heading">Gallery</h2>
+                <p class="section-desc reveal-up">Glimpses of the beauty, culture, and wonder that await in Rajarata.</p>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <figure class="gallery-item reveal-up" data-index="0">
+                    <img src="https://images.unsplash.com/photo-1569949380638-555a28b7475e?w=800&q=80" alt="Ruwanwelisaya Stupa golden dome" loading="lazy">
+                    <figcaption>Ancient Stupa</figcaption>
+                </figure>
+                <figure class="gallery-item reveal-up wide" data-index="1">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=80" alt="Serene Sri Lankan reservoir at sunset" loading="lazy">
+                    <figcaption>Kala Wewa Reservoir</figcaption>
+                </figure>
+                <figure class="gallery-item reveal-up tall" data-index="2">
+                    <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?w=800&q=80" alt="Sri Lankan elephant in the wild" loading="lazy">
+                    <figcaption>Wildlife of Wilpattu</figcaption>
+                </figure>
+                <figure class="gallery-item reveal-up" data-index="3">
+                    <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=800&q=80" alt="Mihintale temple steps at dawn" loading="lazy">
+                    <figcaption>Mihintale at Dawn</figcaption>
+                </figure>
+                <figure class="gallery-item reveal-up" data-index="4">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80" alt="Lush green forest landscape" loading="lazy">
+                    <figcaption>Ritigala Forest</figcaption>
+                </figure>
+                <figure class="gallery-item reveal-up wide" data-index="5">
+                    <img src="https://images.unsplash.com/photo-1609766856921-7e0a0c06184d?w=800&q=80" alt="Traditional Sri Lankan village" loading="lazy">
+                    <figcaption>Village Life</figcaption>
+                </figure>
+                <figure class="gallery-item reveal-up" data-index="6">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80" alt="Colorful Sri Lankan curry dishes" loading="lazy">
+                    <figcaption>Local Cuisine</figcaption>
+                </figure>
+                <figure class="gallery-item reveal-up tall" data-index="7">
+                    <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800&q=80" alt="Golden sunrise over landscape" loading="lazy">
+                    <figcaption>Golden Sunrise</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">&times;</button>
+            <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+            <img src="" alt="" id="lightboxImg">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+            <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+        </div>
+
+        <!-- Testimonials -->
+        <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+            <div class="section-header">
+                <p class="section-eyebrow reveal-up">Stories</p>
+                <h2 class="section-title reveal-up" id="testimonials-heading">Travelers Love Rajarata</h2>
+                <p class="section-desc reveal-up">Hear from those who have walked these ancient paths before you.</p>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <blockquote>"Walking through Anuradhapura at sunrise was a spiritual experience I'll never forget. The scale of the ancient stupas against the morning light is simply breathtaking. Rajarata isn't just a destination — it's a journey through time."</blockquote>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Sarah Mitchell" loading="lazy">
+                        <div>
+                            <strong>Sarah Mitchell</strong>
+                            <span>Travel Photographer, UK</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <blockquote>"Our family safari in Wilpattu was magical. We spotted leopards, elephants, and countless birds. The kids still talk about it! The guides were incredibly knowledgeable and passionate about conservation. A must-do for nature lovers."</blockquote>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Marcus Chen" loading="lazy">
+                        <div>
+                            <strong>Marcus Chen</strong>
+                            <span>Family Traveler, Singapore</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <blockquote>"The village homestay experience changed my perspective on travel. Cooking with a local family, learning about their traditions, and sharing stories under the stars — this is the authentic Sri Lanka that guidebooks can't capture."</blockquote>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Elena Rodriguez" loading="lazy">
+                        <div>
+                            <strong>Elena Rodriguez</strong>
+                            <span>Solo Traveler, Spain</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <blockquote>"As a history enthusiast, Rajarata exceeded every expectation. The ancient irrigation systems, the precision of the Aukana Buddha, the meditation caves of Ritigala — every site tells a story of human ingenuity and devotion."</blockquote>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Dr. James Whitfield" loading="lazy">
+                        <div>
+                            <strong>Dr. James Whitfield</strong>
+                            <span>History Professor, Australia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-dots" id="testimonialDots" role="tablist" aria-label="Testimonial navigation">
+                <!-- Generated by JS -->
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about" aria-labelledby="about-heading">
+            <div class="about-container">
+                <div class="about-image reveal-up">
+                    <img src="https://images.unsplash.com/photo-1580137189272-c9379f8864fd?w=800&q=80" alt="Aukana Buddha statue detail" loading="lazy">
+                </div>
+                <div class="about-content">
+                    <p class="section-eyebrow reveal-up">About Us</p>
+                    <h2 class="section-title reveal-up" id="about-heading">Preserving Heritage, Creating Journeys</h2>
+                    <p class="reveal-up">Rajarata was born from a deep love for Sri Lanka's ancient heartland. We are a team of local experts, historians, naturalists, and storytellers dedicated to sharing the authentic magic of this sacred region.</p>
+                    <p class="reveal-up">Our mission is simple: to create travel experiences that are immersive, respectful, and transformative. We believe that when you walk these ancient paths, you don't just see history — you feel it.</p>
+                    <div class="about-stats reveal-up">
+                        <div class="about-stat">
+                            <span class="about-stat-number">12+</span>
+                            <span class="about-stat-label">Years of Experience</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="about-stat-number">5,000+</span>
+                            <span class="about-stat-label">Happy Travelers</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="about-stat-number">50+</span>
+                            <span class="about-stat-label">Local Partners</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta" id="cta" aria-label="Call to action">
+            <div class="cta-bg">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80" alt="Sri Lankan mountain landscape" loading="lazy">
+                <div class="cta-overlay"></div>
+            </div>
+            <div class="cta-content">
+                <h2 class="reveal-up">Your Rajarata Adventure Starts Here</h2>
+                <p class="reveal-up">Leave the ordinary behind and discover the stories, landscapes, and traditions of ancient Sri Lanka. Let us craft a journey that stays with you forever.</p>
+                <a href="#planner" class="btn btn-primary btn-lg reveal-up">Start Exploring</a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact" aria-labelledby="contact-heading">
+            <div class="section-header">
+                <p class="section-eyebrow reveal-up">Connect</p>
+                <h2 class="section-title reveal-up" id="contact-heading">Get in Touch</h2>
+                <p class="section-desc reveal-up">Have questions? We'd love to hear from you. Let's plan your perfect journey together.</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info reveal-up">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>45 Temple Road, Anuradhapura<br>Sri Lanka 50000</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>hello@rajarata.travel<br>bookings@rajarata.travel</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+94 25 222 3344<br>+94 77 123 4567</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form reveal-up" id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="contactName">Your Name</label>
+                            <input type="text" id="contactName" name="name" required aria-required="true" placeholder="John Doe">
+                            <span class="form-error" id="nameError">Please enter your name</span>
+                        </div>
+                        <div class="form-field">
+                            <label for="contactEmail">Email Address</label>
+                            <input type="email" id="contactEmail" name="email" required aria-required="true" placeholder="john@example.com">
+                            <span class="form-error" id="emailError">Please enter a valid email</span>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="contactSubject">Subject</label>
+                        <select id="contactSubject" name="subject">
+                            <option value="general">General Inquiry</option>
+                            <option value="booking">Booking Request</option>
+                            <option value="custom">Custom Itinerary</option>
+                            <option value="partnership">Partnership</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="contactMessage">Your Message</label>
+                        <textarea id="contactMessage" name="message" rows="5" required aria-required="true" placeholder="Tell us about your dream trip..."></textarea>
+                        <span class="form-error" id="messageError">Please enter your message</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                    <p class="form-success" id="formSuccess" role="status">Thank you! We'll get back to you within 24 hours.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo" aria-label="Rajarata Home">
+                    <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 28L20 10L28 28H12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        <circle cx="20" cy="22" r="3" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <span class="logo-text">Rajarata</span>
+                </a>
+                <p>Discover the ancient heart of Sri Lanka. Authentic journeys through 2,500 years of heritage, nature, and culture.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                    <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                    <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+                    <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.33 29 29 0 00-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#experiences">Experiences</a></li>
+                    <li><a href="#heritage">Culture</a></li>
+                    <li><a href="#guide">Travel Guide</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Popular Destinations</h4>
+                <ul>
+                    <li><a href="#">Anuradhapura</a></li>
+                    <li><a href="#">Mihintale</a></li>
+                    <li><a href="#">Wilpattu National Park</a></li>
+                    <li><a href="#">Ritigala</a></li>
+                    <li><a href="#">Aukana</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Stay Inspired</h4>
+                <p>Subscribe for travel tips, hidden gems, and exclusive offers from Rajarata.</p>
+                <form class="newsletter-form" id="newsletterForm" novalidate>
+                    <input type="email" id="newsletterEmail" placeholder="Your email address" required aria-required="true" aria-label="Email for newsletter">
+                    <button type="submit" class="btn btn-primary" aria-label="Subscribe to newsletter">Subscribe</button>
+                </form>
+                <p class="newsletter-success" id="newsletterSuccess" role="status">Welcome aboard! Check your inbox soon.</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Rajarata Travel. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
